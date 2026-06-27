@@ -39,7 +39,7 @@ class _CompraFormsDemoState extends State<CompraFormsDemo> {
               onGenerateRoute: (route) {
                 return StackPagesRoute(
                   previousPages: [],
-                  enterPage: LoginPage(),
+                  enterPage: const LoginPage(),
                   //enterPage: PlantFormPayment(),
                 );
               },
